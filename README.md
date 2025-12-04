@@ -1,6 +1,8 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
+This is a fork from [Lenostatos/crownsegmentr](https://github.com/Lenostatos/crownsegmentr). Development is taking place there.
+
 # crownsegmentr
 
 <!-- badges: start -->
